@@ -2673,9 +2673,9 @@ dependencies = [
 
 [[package]]
 name = "pact_verifier"
-version = "1.6.0"
+version = "1.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "38b37c9126fd5d4c3d10851fc56ad5fb3e643d600220aeca9f57dda1c2659600"
+checksum = "f7e5fbbe965d1a344b452962a0fdc02cee32bb394079cfb58b147c96826898e8"
 dependencies = [
  "ansi_term",
  "anyhow",
