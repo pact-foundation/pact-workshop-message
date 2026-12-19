@@ -17,5 +17,5 @@ rdkafka = { version ="~0.40.0"}
 rdkafka = { version ="~0.40.0", features=["cmake-build"] }
 
 [dev-dependencies]
-pact_consumer = "=1.4.11"
+pact_consumer = "=1.4.12"
 expectest = "=0.12.0"
